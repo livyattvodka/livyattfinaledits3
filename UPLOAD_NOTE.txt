@@ -1,0 +1,4 @@
+Updated from Livyatt_OurStory_TextCopyEdits_WORKING.zip
+- Replaced the Our Story footer bottle image with the supplied purple emblem artwork.
+- Added assets/footer-emblem.png and updated ourstory.html to use it.
+- Adjusted footer image CSS so the emblem fits neatly in the existing square area.
